@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://insights-x4w7w0.maxwin303sou.cfd/sitemap.xml
